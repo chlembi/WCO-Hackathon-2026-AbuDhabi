@@ -51,7 +51,7 @@ Your solution must process the CSV file and output results for the following 4 L
     3. **Logic:** - Calculate the **Daily Total Value (AED)** for the importer.
        - If Daily Total <= 1,000 AED: **Duty = 0 (Exempt)**.
        - If Daily Total > 1,000 AED: **Duty applies to all items**.
-    4. **Calculation:** `Duty = Item Value (AED) * 5%` (Assume standard 5% tariff for this challenge).
+    4. **Calculation:** `Duty = Item Value (AED) * 5%`(example)
 
 ### 4️⃣ Level 4: The Protection Engine (Safety)
 * **Goal:** Flag high-risk items regardless of value.
