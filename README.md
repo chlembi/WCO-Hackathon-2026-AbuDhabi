@@ -9,10 +9,10 @@ You have been recruited to build the **Intelligence Engine** for the next genera
 With the explosion of E-Commerce, we can no longer check every package physically. We need **Algorithms** to detect fraud, calculate revenue, and protect society. Your goal is to operationalize the **WCO Framework of Standards on Cross-Border E-Commerce**.
 
 ## 📂 The Data
-You are provided with a synthetic dataset representing **20,000 real-time E-Commerce Orders** entering Abu Dhabi.
+You are provided with a synthetic dataset representing **10,000 real-time E-Commerce Orders** entering Abu Dhabi.
 
-- **File:** `data/auh_customs_2026_hackathon.csv`
-- **Context:** Data represents "Advance Electronic Data" (AED) sent by marketplace platforms before the plane lands.
+* **File:** `data/auh_customs_2026_hackathon.zip` (Compressed CSV)
+* **Context:** This data simulates a raw feed from a major online marketplace sent to Customs before the plane lands..
 
 ### Data Dictionary
 | Column | Description |
