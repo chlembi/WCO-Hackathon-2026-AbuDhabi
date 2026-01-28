@@ -57,11 +57,5 @@ Your solution must process the CSV file and output results for the following 4 L
 * **Goal:** Flag high-risk items regardless of value.
 * **Reference:** See `documents/Risk_Profile_Alert.pdf` for specific targeting keywords (e.g., Drones, Weapons, Lithium Batteries).
 
----
-
-## 🛠️ How to Submit
-1. Process the `auh_customs_2026_hackathon.csv`.
-2. Generate an output CSV containing your flags and calculations.
-3. Present your Dashboard/UI to the judges.
 
 **Good Luck! 🦅**
